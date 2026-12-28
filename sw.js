@@ -1,6 +1,6 @@
 // Lets the installed game open without a connection. vite.config.ts fills in the two constants at build time.
-const VERSION = 'e915746942e4';
-const FILES = ["assets/barlow-semi-condensed-latin-400-normal-DlzeKIMS.woff2","assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2","assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2","assets/index-BTZ8nhaV.js","assets/index-BiMDrv8l.css","assets/tilt-neon-latin-400-normal-DUo0bAXn.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest"];
+const VERSION = 'b84cd9a958ed';
+const FILES = ["assets/barlow-semi-condensed-latin-400-normal-DlzeKIMS.woff2","assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2","assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2","assets/index-BjjYu9Dm.css","assets/index-dqlvFIyj.js","assets/tilt-neon-latin-400-normal-DUo0bAXn.woff2","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest"];
 // Other games share this web address, so only ever touch caches with this prefix.
 const PREFIX = 'neon-burst-';
 const NAME = PREFIX + VERSION;
